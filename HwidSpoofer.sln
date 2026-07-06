@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.37411.7
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "HwidSpoofer", "HwidSpoofer.vcxproj", "{6234C121-2335-4E2F-8BD2-2C826A8DEC78}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Injector", "..\Injector\Injector.vcxproj", "{7AF3F902-74D2-4822-AA14-89924A3D5D10}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Injector", "Injector\Injector.vcxproj", "{7AF3F902-74D2-4822-AA14-89924A3D5D10}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
