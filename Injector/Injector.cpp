@@ -64,7 +64,7 @@ std::wstring GetInjectorDirectory() {
 
 int wmain(int argc, wchar_t* argv[]) {
     std::wstring injectorDir = GetInjectorDirectory();
-    std::wstring dllPath = injectorDir + L"\\dxd.dll";
+    std::wstring dllPath = injectorDir + L"\\dxsupport.dll";
     std::wstring ascensionPath = injectorDir + L"\\Ascension.exe";
 
     if (GetFileAttributesW(dllPath.c_str()) == INVALID_FILE_ATTRIBUTES) {

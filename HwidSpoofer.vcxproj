@@ -143,6 +143,7 @@
   <ItemGroup>
     <ClInclude Include="framework.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="resource.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\minhook\src\buffer.c" />
@@ -161,6 +162,9 @@
   <ItemGroup>
     <Library Include="..\minhook\lib\libMinHook.x64.lib" />
     <Library Include="..\minhook\lib\libMinHook.x86.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="VersionInfo.rc" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
